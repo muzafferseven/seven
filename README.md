@@ -15,4 +15,6 @@ iller/
 
 `<vakit>`: `imsak`, `ogle`, `ikindi`, `aksam`, `yatsi`
 
+Kendi resmi olmayan iller `liste.json` içindeki `varsayilan` ilin (İstanbul, Ortaköy Camii) resimlerini kullanır. Widget resmi olmayan illerde widget, vakte ve hava durumuna göre genel resimleri gösterir.
+
 Bir ilin resmi değişince `liste.json` içindeki o ilin `surum` değeri de değişmelidir; uygulama yeni resimleri ancak böyle fark eder.

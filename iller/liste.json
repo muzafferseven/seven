@@ -1,7 +1,66 @@
 {
- "surum": 1,
- "aciklama": "Oku uygulaması il cami resimleri. Uygulama bu listeyi okuyup kullanıcının iline ait resimleri indirir.",
+ "surum": 2,
+ "aciklama": "Oku uygulaması il cami resimleri. Uygulama bu listeyi okuyup kullanıcının iline ait resimleri indirir. Kendi resmi olmayan iller 'varsayilan' ilin resimlerini kullanır.",
+ "varsayilan": "istanbul",
  "iller": {
+  "ankara": {
+   "ad": "Ankara",
+   "surum": "1aa7f3afba",
+   "dosyalar": [
+    "alarm_aksam.webp",
+    "alarm_ikindi.webp",
+    "alarm_imsak.webp",
+    "alarm_ogle.webp",
+    "alarm_yatsi.webp",
+    "bildirim_aksam.webp",
+    "bildirim_ikindi.webp",
+    "bildirim_imsak.webp",
+    "bildirim_ogle.webp",
+    "bildirim_yatsi.webp",
+    "widget_aksam.webp",
+    "widget_ikindi.webp",
+    "widget_imsak.webp",
+    "widget_ogle.webp",
+    "widget_yatsi.webp"
+   ]
+  },
+  "eskisehir": {
+   "ad": "Eskişehir",
+   "surum": "00d93ed220",
+   "dosyalar": [
+    "alarm_aksam.webp",
+    "alarm_ikindi.webp",
+    "alarm_imsak.webp",
+    "alarm_ogle.webp",
+    "alarm_yatsi.webp",
+    "bildirim_aksam.webp",
+    "bildirim_ikindi.webp",
+    "bildirim_imsak.webp",
+    "bildirim_ogle.webp",
+    "bildirim_yatsi.webp",
+    "widget_aksam.webp",
+    "widget_ikindi.webp",
+    "widget_imsak.webp",
+    "widget_ogle.webp",
+    "widget_yatsi.webp"
+   ]
+  },
+  "istanbul": {
+   "ad": "İstanbul",
+   "surum": "feabc0b431",
+   "dosyalar": [
+    "alarm_aksam.webp",
+    "alarm_ikindi.webp",
+    "alarm_imsak.webp",
+    "alarm_ogle.webp",
+    "alarm_yatsi.webp",
+    "bildirim_aksam.webp",
+    "bildirim_ikindi.webp",
+    "bildirim_imsak.webp",
+    "bildirim_ogle.webp",
+    "bildirim_yatsi.webp"
+   ]
+  },
   "konya": {
    "ad": "Konya",
    "surum": "e9fc574dec",
