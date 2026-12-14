@@ -89,7 +89,7 @@
   },
   "istanbul": {
    "ad": "İstanbul",
-   "surum": "feabc0b431",
+   "surum": "f9c8909283",
    "dosyalar": [
     "alarm_aksam.webp",
     "alarm_ikindi.webp",
@@ -100,7 +100,12 @@
     "bildirim_ikindi.webp",
     "bildirim_imsak.webp",
     "bildirim_ogle.webp",
-    "bildirim_yatsi.webp"
+    "bildirim_yatsi.webp",
+    "widget_aksam.webp",
+    "widget_ikindi.webp",
+    "widget_imsak.webp",
+    "widget_ogle.webp",
+    "widget_yatsi.webp"
    ]
   },
   "konya": {
