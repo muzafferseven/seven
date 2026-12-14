@@ -123,6 +123,27 @@
     "widget_ogle.webp",
     "widget_yatsi.webp"
    ]
+  },
+  "yozgat": {
+   "ad": "Yozgat",
+   "surum": "b84d7786b8",
+   "dosyalar": [
+    "alarm_aksam.webp",
+    "alarm_ikindi.webp",
+    "alarm_imsak.webp",
+    "alarm_ogle.webp",
+    "alarm_yatsi.webp",
+    "bildirim_aksam.webp",
+    "bildirim_ikindi.webp",
+    "bildirim_imsak.webp",
+    "bildirim_ogle.webp",
+    "bildirim_yatsi.webp",
+    "widget_aksam.webp",
+    "widget_ikindi.webp",
+    "widget_imsak.webp",
+    "widget_ogle.webp",
+    "widget_yatsi.webp"
+   ]
   }
  }
 }
