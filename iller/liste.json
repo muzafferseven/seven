@@ -3,6 +3,27 @@
  "aciklama": "Oku uygulaması il cami resimleri. Uygulama bu listeyi okuyup kullanıcının iline ait resimleri indirir. Kendi resmi olmayan iller 'varsayilan' ilin resimlerini kullanır.",
  "varsayilan": "istanbul",
  "iller": {
+  "adana": {
+   "ad": "Adana",
+   "surum": "3ba7c6c2e2",
+   "dosyalar": [
+    "alarm_aksam.webp",
+    "alarm_ikindi.webp",
+    "alarm_imsak.webp",
+    "alarm_ogle.webp",
+    "alarm_yatsi.webp",
+    "bildirim_aksam.webp",
+    "bildirim_ikindi.webp",
+    "bildirim_imsak.webp",
+    "bildirim_ogle.webp",
+    "bildirim_yatsi.webp",
+    "widget_aksam.webp",
+    "widget_ikindi.webp",
+    "widget_imsak.webp",
+    "widget_ogle.webp",
+    "widget_yatsi.webp"
+   ]
+  },
   "ankara": {
    "ad": "Ankara",
    "surum": "1aa7f3afbac",
