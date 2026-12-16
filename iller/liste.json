@@ -1,7 +1,7 @@
 {
- "surum": 2,
+ "surum": "2b",
  "aciklama": "Oku uygulaması il cami resimleri. Uygulama bu listeyi okuyup kullanıcının iline ait resimleri indirir. Kendi resmi olmayan iller 'varsayilan' ilin resimlerini kullanır.",
- "varsayilan": "istanbul",
+ "varsayilan": "bursa",
  "iller": {
   "ankara": {
    "ad": "Ankara",
