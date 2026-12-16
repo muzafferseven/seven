@@ -24,6 +24,27 @@
     "widget_yatsi.webp"
    ]
   },
+  "bursa": {
+   "ad": "Bursa",
+   "surum": "b761e86e36",
+   "dosyalar": [
+    "alarm_aksam.webp",
+    "alarm_ikindi.webp",
+    "alarm_imsak.webp",
+    "alarm_ogle.webp",
+    "alarm_yatsi.webp",
+    "bildirim_aksam.webp",
+    "bildirim_ikindi.webp",
+    "bildirim_imsak.webp",
+    "bildirim_ogle.webp",
+    "bildirim_yatsi.webp",
+    "widget_aksam.webp",
+    "widget_ikindi.webp",
+    "widget_imsak.webp",
+    "widget_ogle.webp",
+    "widget_yatsi.webp"
+   ]
+  },
   "cankiri": {
    "ad": "Çankırı",
    "surum": "7c63d5c66a",
