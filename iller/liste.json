@@ -322,7 +322,7 @@
  "tema": {
   "ad": "Ramazan",
   "aciklama": "acik:true yapılırsa hemen açılır; ya da bas/bit tarihleri (YYYY-AA-GG) arasında kendiliğinden açılır.",
-  "acik": false,
+  "acik": true,
   "bas": "",
   "bit": "",
   "resim": "tema/ramazan/ana.webp",
