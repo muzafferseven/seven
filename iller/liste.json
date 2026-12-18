@@ -326,7 +326,7 @@
   "bas": "2027-02-07",
   "bit": "2027-03-11",
   "resim": "tema/ramazan/ana.webp",
-  "surum": "7630b00a1c",
+  "surum": "8e66f70d57",
   "oran": 0.4892,
   "alan": {
    "kuran": [
@@ -384,6 +384,7 @@
     22.09
    ]
   },
-  "ust": "tema/ramazan/ust.webp"
+  "ust": "tema/ramazan/ust.webp",
+  "css": "tema/ramazan/tema.css"
  }
 }
